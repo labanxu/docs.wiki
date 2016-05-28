@@ -1,22 +1,22 @@
 vi command
 
 # Quitting
-:x Exit, saving changes
-:q Exit as long as there have been no changes
-ZZ Exit and save changes if any have been made
-:q! Exit and ignore any changes
+* :x Exit, saving changes
+* :q Exit as long as there have been no changes
+* ZZ Exit and save changes if any have been made
+* :q! Exit and ignore any changes
 
 
 
 Inserting Text
-i Insert before cursor
-I Insert before line
-a Append after cursor
-A Append after line
-o Open a new line after current line
-O Open a new line before current line
-r Replace one character
-R Replace many characters
+* i Insert before cursor
+* I Insert before line
+* a Append after cursor
+* A Append after line
+* o Open a new line after current line
+* O Open a new line before current line
+* r Replace one character
+* R Replace many characters
 
 
 
@@ -164,19 +164,19 @@ Ranges may precede most "colon" commands and cause them to be executed on a line
 
 
 Files
-:w file Write to file
-:r file Read file in after line
-:n Go to next file
-:p Go to previos file
-:e file Edit file
-!!program Replace line with output from program
+* :w file Write to file
+* :r file Read file in after line
+* :n Go to next file
+* :p Go to previos file
+* :e file Edit file
+* !!program Replace line with output from program
 
 
 
 Other
-~ Toggle upp and lower case
-J Join lines
-. Repeat last text-changing command
-u Undo last change
-U Undo all changes to line
+* ~ Toggle upp and lower case
+* J Join lines
+* . Repeat last text-changing command
+* u Undo last change
+* U Undo all changes to line
 
