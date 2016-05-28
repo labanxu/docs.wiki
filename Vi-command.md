@@ -69,14 +69,14 @@ Like deletion, almost all yank commands are performed by typing y followed by a 
 
 ## Changing text
 The change command is a deletion command that leaves the editor in insert mode. It is performed by typing c followed by a motion. For wxample cw changes a word. A few other change commands are:
-C Change to the end of the line
-cc Change the whole line
+* C Change to the end of the line
+* cc Change the whole line
 
 
 
 ## Putting text
-p Put after the position or after the line
-P Put before the poition or before the line
+* p Put after the position or after the line
+* P Put before the poition or before the line
 
 
 
