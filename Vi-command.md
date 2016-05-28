@@ -18,8 +18,10 @@
 * r Replace one character
 * R Replace many characters
 
-
-
+## Show line number
+* set nonumber: hide the line number
+* set number: display the line number  
+ 
 ## Motion
 * h Move left
 * j Move down
